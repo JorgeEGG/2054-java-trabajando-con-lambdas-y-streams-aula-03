@@ -18,6 +18,7 @@ public class Principal {
     private final String URL_BASE = "https://www.omdbapi.com/?t=";
     private final String API_KEY = "&apikey=4fc7c187";
     private ConvierteDatos conversor = new ConvierteDatos();
+    
     public void muestraElMenu(){
         System.out.println("Escribe el nombre de la série que deseas buscar");
         //Busca los datos generales de las series
